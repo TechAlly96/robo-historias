@@ -1561,7 +1561,7 @@
    "inicio": "2026-11-29T02:15:18+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1570,10 +1570,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-11-29T02:15:20+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-11-29T02:18:15+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "O Sorriso Limpinho de Guto e o Respeito 🪥",
+   "especie": "patinho"
   }
  ],
- "atualizado": "2026-11-29T02:15:21+00:00"
+ "atualizado": "2026-11-29T02:18:16+00:00"
 }
