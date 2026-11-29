@@ -350,5 +350,26 @@
     "roteirista": "gemini:gemini-3.7-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-11-29T02:46:20+00:00",
+    "id": "wK_mQQzu34s",
+    "url": "https://youtube.com/shorts/wK_mQQzu34s",
+    "titulo": "O Sorriso Limpinho de Guto e o Respeito 🪥",
+    "moral": "Devemos tratar os outros com a mesma gentileza e respeito com que gostamos de ser tratados.",
+    "privacidade": "public",
+    "materia": "saúde e higiene",
+    "topico": "escovar os dentes",
+    "valor": "respeito",
+    "especie": "patinho",
+    "versiculo": {
+      "ref": "Mateus 7:12",
+      "texto": "Tudo o que vós quereis que os homens vos façam, fazei-lho também vós."
+    },
+    "resumo": "Guto escolhe respeitar e ajudar sua amiga Babi a escovar os dentes corretamente, aprendendo a tratar os outros com amor.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
