@@ -1599,7 +1599,22 @@
    "video": "https://youtube.com/shorts/wK_mQQzu34s",
    "imagens": 17,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 46328497518,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-11-30T00:23:07+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-11-30T00:23:07+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-11-29T02:46:20+00:00"
+ "atualizado": "2026-11-30T00:23:07+00:00"
 }
