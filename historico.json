@@ -371,5 +371,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-11-30T00:56:33+00:00",
+    "id": "7j3TsCQuty8",
+    "url": "https://youtube.com/shorts/7j3TsCQuty8",
+    "titulo": "Caio e as Palavras Mágicas",
+    "moral": "Perdoar traz paz ao coração.",
+    "privacidade": "public",
+    "materia": "português",
+    "topico": "as palavras mágicas: por favor, obrigado, com licença e desculpe",
+    "valor": "perdão",
+    "especie": "leãozinho",
+    "versiculo": {
+      "ref": "Efésios 4:32",
+      "texto": "Sede uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros."
+    },
+    "resumo": "Caio perdoa Celo e usa palavras mágicas.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
