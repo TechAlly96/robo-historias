@@ -1607,7 +1607,7 @@
    "inicio": "2026-11-30T00:23:07+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1620,6 +1620,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-11-30T00:35:59+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-11-30T00:44:19+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -1627,5 +1631,5 @@
    "especie": "leãozinho"
   }
  ],
- "atualizado": "2026-11-30T00:35:59+00:00"
+ "atualizado": "2026-11-30T00:44:19+00:00"
 }
