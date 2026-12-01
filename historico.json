@@ -392,5 +392,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-01T07:27:20+00:00",
+    "id": "r2iwViHvt58",
+    "url": "https://youtube.com/shorts/r2iwViHvt58",
+    "titulo": "Tuco e a Pedra da Verdade 📐",
+    "moral": "Ser honesto traz paz ao coração e fortalece a amizade, pois Deus ama a verdade.",
+    "privacidade": "public",
+    "materia": "matemática",
+    "topico": "formas geométricas: círculo, quadrado e triângulo",
+    "valor": "honestidade",
+    "especie": "corujinha",
+    "versiculo": {
+      "ref": "Efésios 4:25",
+      "texto": "Deixai a mentira e falai a verdade cada um com o seu próximo."
+    },
+    "resumo": "Tuco derruba um bloco quadrado, sente medo de mentir, mas pede ajuda à mãe para recuperá-lo com verdade.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
