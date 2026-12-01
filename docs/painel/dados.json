@@ -1651,8 +1651,8 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2026-12-01T05:48:07+00:00",
-   "fim": null,
-   "situacao": "rodando",
+   "fim": "2026-12-01T06:00:55+00:00",
+   "situacao": "erro",
    "etapa": "2/5 Imagens",
    "etapas": [
     {
@@ -1670,8 +1670,13 @@
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "A Corujinha Pepe e a Soma da Verdade 🦉",
-   "especie": "corujinha"
+   "especie": "corujinha",
+   "imagens": 7,
+   "mensagem": "As IAs de texto (Gemini e Groq) estavam fora do ar ou sem cota naquele momento. Isso costuma passar sozinho; o robô tenta de novo no próximo horário.",
+   "recupera": true,
+   "tecnico": "RuntimeError: Todos os provedores falharam: The read operation timed out",
+   "etapa_erro": "2/5 Imagens"
   }
  ],
- "atualizado": "2026-12-01T05:56:49+00:00"
+ "atualizado": "2026-12-01T06:00:56+00:00"
 }
