@@ -1684,7 +1684,7 @@
    "inicio": "2026-12-01T07:18:48+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "3/5 Narração",
+   "etapa": "4/5 Montagem",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1701,12 +1701,17 @@
     {
      "nome": "3/5 Narração",
      "inicio": "2026-12-01T07:24:08+00:00"
+    },
+    {
+     "nome": "4/5 Montagem",
+     "inicio": "2026-12-01T07:24:26+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "Tuco e a Pedra da Verdade 📐",
-   "especie": "corujinha"
+   "especie": "corujinha",
+   "voz": "Gemini TTS (gemini-3.8-flash-tts)"
   }
  ],
- "atualizado": "2026-12-01T07:24:09+00:00"
+ "atualizado": "2026-12-01T07:24:26+00:00"
 }
