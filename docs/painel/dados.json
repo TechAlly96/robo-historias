@@ -1684,7 +1684,7 @@
    "inicio": "2026-12-01T07:18:48+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1693,10 +1693,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-01T07:18:50+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-01T07:21:39+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Tuco e a Pedra da Verdade 📐",
+   "especie": "corujinha"
   }
  ],
- "atualizado": "2026-12-01T07:18:50+00:00"
+ "atualizado": "2026-12-01T07:21:40+00:00"
 }
