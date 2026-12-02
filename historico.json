@@ -413,5 +413,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-02T13:24:33+00:00",
+    "id": "XtEvb_KVFbk",
+    "url": "https://youtube.com/shorts/XtEvb_KVFbk",
+    "titulo": "Beto e o Perigo do Fogo na Floresta 🔥",
+    "moral": "Em tudo dai graças.",
+    "privacidade": "public",
+    "materia": "segurança",
+    "topico": "não brincar com fogo nem fósforos",
+    "valor": "gratidão",
+    "especie": "onça-pintada",
+    "versiculo": {
+      "ref": "1 Tessalonicenses 5:18",
+      "texto": "Em tudo dai graças."
+    },
+    "resumo": "Beto encontra fósforos, lembra do perigo e chama sua mãe para segurança, aprendendo a agradecer a Deus.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash-lite",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
