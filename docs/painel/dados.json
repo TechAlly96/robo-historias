@@ -1776,7 +1776,7 @@
    "inicio": "2026-12-03T17:18:40+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1789,6 +1789,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-03T17:22:07+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-12-03T17:30:03+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -1796,5 +1800,5 @@
    "especie": "lobo-guará"
   }
  ],
- "atualizado": "2026-12-03T17:22:07+00:00"
+ "atualizado": "2026-12-03T17:30:03+00:00"
 }
