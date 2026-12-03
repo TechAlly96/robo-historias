@@ -434,5 +434,26 @@
     "roteirista": "gemini:gemini-3.5-flash-lite",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-03T17:33:46+00:00",
+    "id": "EP2JXDm37Y4",
+    "url": "https://youtube.com/shorts/EP2JXDm37Y4",
+    "titulo": "Beto e o Parque Limpo 🌳",
+    "moral": "Em qualquer tempo em que eu temer, confiarei em ti.",
+    "privacidade": "public",
+    "materia": "educação moral e cívica",
+    "topico": "cuidar dos lugares públicos e não jogar lixo no chão",
+    "valor": "coragem",
+    "especie": "lobo-guará",
+    "versiculo": {
+      "ref": "Salmos 56:3",
+      "texto": "Em qualquer tempo em que eu temer, confiarei em ti."
+    },
+    "resumo": "Beto e seu pai limpam o lixo do parque e ensinam a importancia de cuidar dos lugares publicos.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash-lite",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
