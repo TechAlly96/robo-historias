@@ -1776,7 +1776,7 @@
    "inicio": "2026-12-03T17:18:40+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1785,10 +1785,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-03T17:18:43+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-03T17:22:07+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Beto e o Parque Limpo 🌳",
+   "especie": "lobo-guará"
   }
  ],
- "atualizado": "2026-12-03T17:18:43+00:00"
+ "atualizado": "2026-12-03T17:22:07+00:00"
 }
