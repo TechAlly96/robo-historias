@@ -1776,7 +1776,7 @@
    "inicio": "2026-12-03T17:18:40+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "4/5 Montagem",
+   "etapa": "5/5 Publicação",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1797,6 +1797,10 @@
     {
      "nome": "4/5 Montagem",
      "inicio": "2026-12-03T17:30:20+00:00"
+    },
+    {
+     "nome": "5/5 Publicação",
+     "inicio": "2026-12-03T17:31:04+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -1805,5 +1809,5 @@
    "voz": "Gemini TTS (gemini-3.8-flash-tts)"
   }
  ],
- "atualizado": "2026-12-03T17:30:21+00:00"
+ "atualizado": "2026-12-03T17:31:04+00:00"
 }
