@@ -1861,7 +1861,7 @@
    "inicio": "2026-12-04T10:59:26+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1870,10 +1870,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-04T10:59:27+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-04T11:04:45+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Pipoca Descobre a Caatinga 🌵",
+   "especie": "pintinho"
   }
  ],
- "atualizado": "2026-12-04T10:59:27+00:00"
+ "atualizado": "2026-12-04T11:04:45+00:00"
 }
