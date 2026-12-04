@@ -455,5 +455,26 @@
     "roteirista": "gemini:gemini-3.5-flash-lite",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-04T11:20:57+00:00",
+    "id": "7WuAxgLLfdU",
+    "url": "https://youtube.com/shorts/7WuAxgLLfdU",
+    "titulo": "Pipoca Descobre a Caatinga 🌵",
+    "moral": "Em todo o tempo ama o amigo.",
+    "privacidade": "public",
+    "materia": "geografia",
+    "topico": "a Caatinga",
+    "valor": "amizade",
+    "especie": "pintinho",
+    "versiculo": {
+      "ref": "Provérbios 17:17",
+      "texto": "Em todo o tempo ama o amigo."
+    },
+    "resumo": "O pintinho Pipoca aprende sobre a Caatinga com seu amigo quati e escolhe ajudar o colega com amor em vez de ir embora.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash-lite",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
