@@ -1861,7 +1861,7 @@
    "inicio": "2026-12-04T10:59:26+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1874,6 +1874,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-04T11:04:45+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-12-04T11:15:01+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -1881,5 +1885,5 @@
    "especie": "pintinho"
   }
  ],
- "atualizado": "2026-12-04T11:04:45+00:00"
+ "atualizado": "2026-12-04T11:15:01+00:00"
 }
