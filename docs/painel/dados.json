@@ -1822,7 +1822,7 @@
    "inicio": "2026-12-04T10:41:41+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1839,12 +1839,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-04T10:52:24+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-04T10:54:12+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
-   "titulo": "Dudu e a Grande Amizade nos Pampas 🌾",
-   "especie": "ursinho-panda"
+   "titulo": "Pingo e os Amigos na Mata Atlântica 🌳",
+   "especie": "pintinho"
   }
  ],
- "atualizado": "2026-12-04T10:52:25+00:00"
+ "atualizado": "2026-12-04T10:54:13+00:00"
 }
