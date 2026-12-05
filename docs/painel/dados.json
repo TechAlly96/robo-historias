@@ -1907,7 +1907,7 @@
    "inicio": "2026-12-05T01:02:13+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1924,12 +1924,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-05T01:03:42+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-05T01:04:31+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
-   "titulo": "A Lição do Sapinho Joca e a Borboleta 🦋",
-   "especie": "sapinho"
+   "titulo": "Mingau e os Cinco Sentidos no Jardim 🐾",
+   "especie": "gatinho"
   }
  ],
- "atualizado": "2026-12-05T01:03:43+00:00"
+ "atualizado": "2026-12-05T01:04:31+00:00"
 }
