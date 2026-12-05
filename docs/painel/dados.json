@@ -1907,7 +1907,7 @@
    "inicio": "2026-12-05T01:02:13+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "1/5 Roteiro",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1920,6 +1920,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-05T01:02:57+00:00"
+    },
+    {
+     "nome": "1/5 Roteiro",
+     "inicio": "2026-12-05T01:03:42+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -1927,5 +1931,5 @@
    "especie": "sapinho"
   }
  ],
- "atualizado": "2026-12-05T01:02:57+00:00"
+ "atualizado": "2026-12-05T01:03:43+00:00"
 }
