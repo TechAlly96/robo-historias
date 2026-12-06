@@ -497,5 +497,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-06T00:26:42+00:00",
+    "id": "d0y9qkdpBv4",
+    "url": "https://youtube.com/shorts/d0y9qkdpBv4",
+    "titulo": "A Hora do Soninho do Tobi 🐶",
+    "moral": "Ter responsabilidade com a rotina e não ceder à preguiça nos prepara para fazer o bem com sabedoria.",
+    "privacidade": "public",
+    "materia": "saúde e higiene",
+    "topico": "dormir cedo e bem",
+    "valor": "responsabilidade",
+    "especie": "cachorrinho",
+    "versiculo": {
+      "ref": "Provérbios 6:6",
+      "texto": "Vai ter com a formiga, ó preguiçoso; olha para os seus caminhos e sê sábio."
+    },
+    "resumo": "Tobi quer ficar acordado brincando à noite, mas escolhe ser responsável ao aprender com sua mãe que dormir bem traz saúde e energia.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.7-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
