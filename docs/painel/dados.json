@@ -1961,7 +1961,7 @@
    "inicio": "2026-12-06T00:10:34+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -1970,10 +1970,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-06T00:10:38+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-06T00:14:53+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "A Hora do Soninho do Tobi 🐶",
+   "especie": "cachorrinho"
   }
  ],
- "atualizado": "2026-12-06T00:10:38+00:00"
+ "atualizado": "2026-12-06T00:14:53+00:00"
 }
