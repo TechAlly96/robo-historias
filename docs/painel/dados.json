@@ -1953,7 +1953,22 @@
    "video": "https://youtube.com/shorts/j5UdxQsLiyE",
    "imagens": 20,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 47586264680,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-06T00:10:34+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-06T00:10:34+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-05T01:12:10+00:00"
+ "atualizado": "2026-12-06T00:10:35+00:00"
 }
