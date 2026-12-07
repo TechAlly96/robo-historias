@@ -1999,7 +1999,22 @@
    "video": "https://youtube.com/shorts/d0y9qkdpBv4",
    "imagens": 10,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 47721511419,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-07T00:19:52+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-07T00:19:52+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-06T00:26:42+00:00"
+ "atualizado": "2026-12-07T00:19:53+00:00"
 }
