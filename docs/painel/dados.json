@@ -2007,7 +2007,7 @@
    "inicio": "2026-12-07T00:19:52+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2020,6 +2020,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-07T00:26:12+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-12-07T00:46:03+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -2027,5 +2031,5 @@
    "especie": "girafinha"
   }
  ],
- "atualizado": "2026-12-07T00:26:12+00:00"
+ "atualizado": "2026-12-07T00:46:04+00:00"
 }
