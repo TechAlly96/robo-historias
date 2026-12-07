@@ -518,5 +518,26 @@
     "roteirista": "gemini:gemini-3.7-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-07T00:51:48+00:00",
+    "id": "Ogm_jp4Yors",
+    "url": "https://youtube.com/shorts/Ogm_jp4Yors",
+    "titulo": "O Canto das Rimas e a Alegria de Teca 🦒",
+    "moral": "A alegria é uma escolha diária para agradecer e celebrar com amor o dia que Deus nos deu.",
+    "privacidade": "public",
+    "materia": "português",
+    "topico": "palavras que rimam",
+    "valor": "alegria",
+    "especie": "girafinha",
+    "versiculo": {
+      "ref": "Salmos 118:24",
+      "texto": "Este é o dia que fez o Senhor; regozijemo-nos e alegremo-nos nele."
+    },
+    "resumo": "A girafinha Teca ensina o desanimado tucano Tito a rimar palavras e descobre o poder da alegria verdadeira.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.7-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
