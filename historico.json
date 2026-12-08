@@ -539,5 +539,26 @@
     "roteirista": "gemini:gemini-3.7-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-08T04:31:26+00:00",
+    "id": "G5FQGE7PGRk",
+    "url": "https://youtube.com/shorts/G5FQGE7PGRk",
+    "titulo": "O Elefantinho Dudu e a Cesta de Maçãs 🍎",
+    "moral": "Compartilhar com os outros traz mais alegria ao coração do que guardar tudo para si mesmo.",
+    "privacidade": "public",
+    "materia": "matemática",
+    "topico": "somar pequenas quantidades até 10",
+    "valor": "generosidade",
+    "especie": "elefantinho",
+    "versiculo": {
+      "ref": "Atos 20:35",
+      "texto": "Mais bem-aventurada coisa é dar do que receber."
+    },
+    "resumo": "O elefantinho Dudu soma suas maçãs e decide compartilhá-las com dois amigos famintos, descobrindo a felicidade de ser generoso.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
