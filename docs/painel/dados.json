@@ -2053,7 +2053,7 @@
    "inicio": "2026-12-08T04:23:02+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "3/5 Narração",
+   "etapa": "4/5 Montagem",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2070,12 +2070,17 @@
     {
      "nome": "3/5 Narração",
      "inicio": "2026-12-08T04:28:33+00:00"
+    },
+    {
+     "nome": "4/5 Montagem",
+     "inicio": "2026-12-08T04:28:50+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "O Elefantinho Dudu e a Cesta de Maçãs 🍎",
-   "especie": "elefantinho"
+   "especie": "elefantinho",
+   "voz": "Gemini TTS (gemini-3.8-flash-tts)"
   }
  ],
- "atualizado": "2026-12-08T04:28:33+00:00"
+ "atualizado": "2026-12-08T04:28:51+00:00"
 }
