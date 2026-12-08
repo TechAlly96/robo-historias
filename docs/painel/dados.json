@@ -2045,7 +2045,22 @@
    "video": "https://youtube.com/shorts/Ogm_jp4Yors",
    "imagens": 12,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 47986046933,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-08T04:23:02+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-08T04:23:02+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-07T00:51:49+00:00"
+ "atualizado": "2026-12-08T04:23:02+00:00"
 }
