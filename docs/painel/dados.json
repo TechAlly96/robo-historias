@@ -2053,7 +2053,7 @@
    "inicio": "2026-12-08T04:23:02+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2062,10 +2062,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-08T04:23:04+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-08T04:24:15+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "O Elefantinho Dudu e a Cesta de Maçãs 🍎",
+   "especie": "elefantinho"
   }
  ],
- "atualizado": "2026-12-08T04:23:04+00:00"
+ "atualizado": "2026-12-08T04:24:15+00:00"
 }
