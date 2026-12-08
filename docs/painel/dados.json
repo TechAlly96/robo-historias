@@ -2053,7 +2053,7 @@
    "inicio": "2026-12-08T04:23:02+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2066,6 +2066,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-08T04:24:15+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-12-08T04:28:33+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -2073,5 +2077,5 @@
    "especie": "elefantinho"
   }
  ],
- "atualizado": "2026-12-08T04:24:15+00:00"
+ "atualizado": "2026-12-08T04:28:33+00:00"
 }
