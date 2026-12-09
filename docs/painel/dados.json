@@ -2099,7 +2099,7 @@
    "inicio": "2026-12-09T01:19:27+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2108,10 +2108,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-09T01:19:29+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-09T01:20:26+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "A Viagem Segura da Ovelhinha Tatá 🚗",
+   "especie": "ovelhinha"
   }
  ],
- "atualizado": "2026-12-09T01:19:30+00:00"
+ "atualizado": "2026-12-09T01:20:27+00:00"
 }
