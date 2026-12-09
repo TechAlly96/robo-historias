@@ -560,5 +560,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-09T01:31:41+00:00",
+    "id": "5nqsKwGdWI4",
+    "url": "https://youtube.com/shorts/5nqsKwGdWI4",
+    "titulo": "A Viagem Segura da Ovelhinha Tatá 🚗",
+    "moral": "Esperar com paciência o momento certo traz segurança e alegria para o nosso coração.",
+    "privacidade": "public",
+    "materia": "segurança",
+    "topico": "usar cinto de segurança no carro",
+    "valor": "paciência",
+    "especie": "ovelhinha",
+    "versiculo": {
+      "ref": "Eclesiastes 3:1",
+      "texto": "Tudo tem o seu tempo determinado."
+    },
+    "resumo": "A ovelhinha Tatá quer chegar logo ao parque, mas aprende com sua mãe a esperar pacientemente e afivelar o cinto de segurança antes de partir.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
