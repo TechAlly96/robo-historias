@@ -581,5 +581,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-10T05:59:29+00:00",
+    "id": "NYrHsamRAjY",
+    "url": "https://youtube.com/shorts/NYrHsamRAjY",
+    "titulo": "As Cores da Bandeira e a Obediência do Pepe 🇧🇷",
+    "moral": "Obedecer aos conselhos dos pais nos ensina o caminho certo e agrada a Deus.",
+    "privacidade": "public",
+    "materia": "educação moral e cívica",
+    "topico": "a bandeira do Brasil e suas cores",
+    "valor": "obediência aos pais",
+    "especie": "esquilo",
+    "versiculo": {
+      "ref": "Efésios 6:1",
+      "texto": "Filhos, sede obedientes a vossos pais no Senhor, porque isto é justo."
+    },
+    "resumo": "O esquilinho Pepe aprende as cores da bandeira do Brasil e escolhe obedecer às instruções de sua mãe em vez de agir com pressa.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
