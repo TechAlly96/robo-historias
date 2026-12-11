@@ -2189,9 +2189,9 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2026-12-11T07:37:54+00:00",
-   "fim": null,
-   "situacao": "rodando",
-   "etapa": "5/5 Publicação",
+   "fim": "2026-12-11T07:51:17+00:00",
+   "situacao": "publicado",
+   "etapa": "Finalizado",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2216,13 +2216,20 @@
     {
      "nome": "5/5 Publicação",
      "inicio": "2026-12-11T07:44:06+00:00"
+    },
+    {
+     "nome": "Finalizado",
+     "inicio": "2026-12-11T07:51:17+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "O Bezerrinho Zeca e a Lição do Rio 🌊",
    "especie": "bezerrinho",
-   "voz": "Gemini TTS (gemini-3.8-flash-tts)"
+   "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+   "video": "https://youtube.com/shorts/fw6ejnsTIWA",
+   "imagens": 10,
+   "mensagem": "Vídeo publicado no canal."
   }
  ],
- "atualizado": "2026-12-11T07:44:06+00:00"
+ "atualizado": "2026-12-11T07:51:18+00:00"
 }
