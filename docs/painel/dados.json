@@ -2276,7 +2276,7 @@
    "inicio": "2026-12-12T08:27:04+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2285,10 +2285,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-12T08:27:05+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-12T08:28:04+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Davi e o Segredo da Chuva 🌧️",
+   "especie": "leãozinho"
   }
  ],
- "atualizado": "2026-12-12T08:27:05+00:00"
+ "atualizado": "2026-12-12T08:28:04+00:00"
 }
