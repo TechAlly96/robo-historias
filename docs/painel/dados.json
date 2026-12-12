@@ -2268,7 +2268,22 @@
    "recupera": true,
    "tecnico": "EspecieDificil: a IA de imagem não acertou a espécie 'patinho'",
    "etapa_erro": "2/5 Imagens"
+  },
+  {
+   "id": 48952227080,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-12T08:27:04+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-12T08:27:04+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-12T07:56:32+00:00"
+ "atualizado": "2026-12-12T08:27:04+00:00"
 }
