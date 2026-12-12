@@ -2229,7 +2229,22 @@
    "video": "https://youtube.com/shorts/fw6ejnsTIWA",
    "imagens": 10,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 48948397439,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-12T07:43:51+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-12T07:43:51+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-11T07:51:18+00:00"
+ "atualizado": "2026-12-12T07:43:51+00:00"
 }
