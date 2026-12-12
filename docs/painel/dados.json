@@ -2235,8 +2235,8 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2026-12-12T07:43:51+00:00",
-   "fim": null,
-   "situacao": "rodando",
+   "fim": "2026-12-12T07:56:32+00:00",
+   "situacao": "erro",
    "etapa": "2/5 Imagens",
    "etapas": [
     {
@@ -2262,8 +2262,13 @@
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "O Patinho Pingo e o Segredo da Paz 🦋",
-   "especie": "patinho"
+   "especie": "patinho",
+   "imagens": 14,
+   "mensagem": "A IA de imagem não conseguiu desenhar o animal sorteado nem na segunda história. Os animais difíceis saem do sorteio e o robô tenta de novo no próximo horário.",
+   "recupera": true,
+   "tecnico": "EspecieDificil: a IA de imagem não acertou a espécie 'patinho'",
+   "etapa_erro": "2/5 Imagens"
   }
  ],
- "atualizado": "2026-12-12T07:55:04+00:00"
+ "atualizado": "2026-12-12T07:56:32+00:00"
 }
