@@ -2276,7 +2276,7 @@
    "inicio": "2026-12-12T08:27:04+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2293,12 +2293,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-12T08:29:04+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-12T08:30:18+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
-   "titulo": "Davi e o Segredo da Chuva 🌧️",
-   "especie": "leãozinho"
+   "titulo": "A Corujinha Babi e o Casulo da Paz 🦋",
+   "especie": "corujinha"
   }
  ],
- "atualizado": "2026-12-12T08:29:04+00:00"
+ "atualizado": "2026-12-12T08:30:18+00:00"
 }
