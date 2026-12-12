@@ -623,5 +623,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-12T08:51:38+00:00",
+    "id": "RlRFcVW39TA",
+    "url": "https://youtube.com/shorts/RlRFcVW39TA",
+    "titulo": "A Corujinha Babi e o Casulo da Paz 🦋",
+    "moral": "Quem escolhe a calma e promove a reconciliação constrói a paz que alegra a Deus.",
+    "privacidade": "public",
+    "materia": "ciências",
+    "topico": "como a lagarta vira borboleta",
+    "valor": "paz",
+    "especie": "corujinha",
+    "versiculo": {
+      "ref": "Mateus 5:9",
+      "texto": "Bem-aventurados os pacificadores, porque eles serão chamados filhos de Deus."
+    },
+    "resumo": "A corujinha Babi ensina seus amigos sobre a metamorfose da borboleta e promove a paz para acabar com uma discussão.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
