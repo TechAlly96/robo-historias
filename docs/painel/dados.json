@@ -2330,7 +2330,7 @@
    "inicio": "2026-12-13T05:58:28+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2339,10 +2339,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-13T05:58:30+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-13T05:59:46+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "O Banho Cheiroso de Joca e a Resposta Gentil 🧼",
+   "especie": "onça-pintada"
   }
  ],
- "atualizado": "2026-12-13T05:58:30+00:00"
+ "atualizado": "2026-12-13T05:59:46+00:00"
 }
