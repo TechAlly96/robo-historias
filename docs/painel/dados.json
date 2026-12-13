@@ -2330,7 +2330,7 @@
    "inicio": "2026-12-13T05:58:28+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2343,6 +2343,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-13T05:59:46+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-12-13T06:06:18+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -2350,5 +2354,5 @@
    "especie": "onça-pintada"
   }
  ],
- "atualizado": "2026-12-13T05:59:46+00:00"
+ "atualizado": "2026-12-13T06:06:18+00:00"
 }
