@@ -2322,7 +2322,22 @@
    "video": "https://youtube.com/shorts/RlRFcVW39TA",
    "imagens": 24,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 49074181943,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-13T05:58:28+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-13T05:58:28+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-12T08:51:38+00:00"
+ "atualizado": "2026-12-13T05:58:28+00:00"
 }
