@@ -644,5 +644,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-13T06:10:29+00:00",
+    "id": "z6a1Xt-qKVo",
+    "url": "https://youtube.com/shorts/z6a1Xt-qKVo",
+    "titulo": "O Banho Cheiroso de Joca e a Resposta Gentil 🧼",
+    "moral": "Responder com mansidão e gentileza acalma a irritação e restaura a paz entre amigos.",
+    "privacidade": "public",
+    "materia": "saúde e higiene",
+    "topico": "tomar banho",
+    "valor": "gentileza",
+    "especie": "onça-pintada",
+    "versiculo": {
+      "ref": "Provérbios 15:1",
+      "texto": "A resposta branda desvia o furor."
+    },
+    "resumo": "Quando seu amigo fica furioso por cair na lama, a oncinha Joca escolhe responder com gentileza e o convida para um banho saudável e refrescante.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
