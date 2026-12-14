@@ -2411,7 +2411,7 @@
    "inicio": "2026-12-14T06:46:29+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "3/5 Narração",
+   "etapa": "4/5 Montagem",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2428,12 +2428,17 @@
     {
      "nome": "3/5 Narração",
      "inicio": "2026-12-14T06:49:52+00:00"
+    },
+    {
+     "nome": "4/5 Montagem",
+     "inicio": "2026-12-14T06:50:09+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "O Pintinho Tico e a Semente de Deus 🌱",
-   "especie": "pintinho"
+   "especie": "pintinho",
+   "voz": "Gemini TTS (gemini-3.8-flash-tts)"
   }
  ],
- "atualizado": "2026-12-14T06:49:52+00:00"
+ "atualizado": "2026-12-14T06:50:09+00:00"
 }
