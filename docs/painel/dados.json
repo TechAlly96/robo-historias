@@ -2403,7 +2403,22 @@
    "recupera": true,
    "tecnico": "RuntimeError: Roteiro reprovado em todas as tentativas; nada será publicado.",
    "etapa_erro": "1/5 Roteiro"
+  },
+  {
+   "id": 49229548335,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-14T06:46:29+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-14T06:46:29+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-14T05:50:05+00:00"
+ "atualizado": "2026-12-14T06:46:30+00:00"
 }
