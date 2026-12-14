@@ -2374,8 +2374,8 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2026-12-14T05:40:56+00:00",
-   "fim": null,
-   "situacao": "rodando",
+   "fim": "2026-12-14T05:50:05+00:00",
+   "situacao": "erro",
    "etapa": "1/5 Roteiro",
    "etapas": [
     {
@@ -2397,8 +2397,13 @@
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "Poti e as Palavras da Natureza 🌿",
-   "especie": "lobo-guará"
+   "especie": "lobo-guará",
+   "imagens": 10,
+   "mensagem": "O revisor reprovou o roteiro nas 4 tentativas (erro de português, de conteúdo ou de coerência). O robô escreve uma história nova no próximo horário.",
+   "recupera": true,
+   "tecnico": "RuntimeError: Roteiro reprovado em todas as tentativas; nada será publicado.",
+   "etapa_erro": "1/5 Roteiro"
   }
  ],
- "atualizado": "2026-12-14T05:43:26+00:00"
+ "atualizado": "2026-12-14T05:50:05+00:00"
 }
