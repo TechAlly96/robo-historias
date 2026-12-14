@@ -665,5 +665,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-14T07:00:34+00:00",
+    "id": "vnHg6yRtorM",
+    "url": "https://youtube.com/shorts/vnHg6yRtorM",
+    "titulo": "O Pintinho Tico e a Semente de Deus 🌱",
+    "moral": "Deus criou tudo com perfeição e devemos cuidar da natureza com amor, sabedoria e respeito.",
+    "privacidade": "public",
+    "materia": "português",
+    "topico": "dividir palavras em sílabas",
+    "valor": "cuidado com a criação",
+    "especie": "pintinho",
+    "versiculo": {
+      "ref": "Gênesis 1:31",
+      "texto": "E viu Deus tudo quanto tinha feito, e eis que era muito bom."
+    },
+    "resumo": "No jardim, Tico aprende a dividir palavras em sílabas e escolhe plantar uma semente, cuidando da criação de Deus com gratidão.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
