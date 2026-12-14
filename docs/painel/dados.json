@@ -2376,7 +2376,7 @@
    "inicio": "2026-12-14T05:40:56+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2385,10 +2385,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-14T05:40:58+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-14T05:41:37+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Poti e as Palavras da Natureza 🌿",
+   "especie": "lobo-guará"
   }
  ],
- "atualizado": "2026-12-14T05:40:58+00:00"
+ "atualizado": "2026-12-14T05:41:38+00:00"
 }
