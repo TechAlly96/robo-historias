@@ -2457,7 +2457,7 @@
    "inicio": "2026-12-15T12:00:21+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2466,10 +2466,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-15T12:00:23+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-15T12:08:14+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Chico e as Cestas: Maior e Menor 🍎",
+   "especie": "gatinho"
   }
  ],
- "atualizado": "2026-12-15T12:00:23+00:00"
+ "atualizado": "2026-12-15T12:08:14+00:00"
 }
