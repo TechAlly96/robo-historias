@@ -2457,7 +2457,7 @@
    "inicio": "2026-12-15T12:00:21+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "3/5 Narração",
+   "etapa": "4/5 Montagem",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2474,12 +2474,17 @@
     {
      "nome": "3/5 Narração",
      "inicio": "2026-12-15T12:27:53+00:00"
+    },
+    {
+     "nome": "4/5 Montagem",
+     "inicio": "2026-12-15T12:28:09+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "Chico e as Cestas: Maior e Menor 🍎",
-   "especie": "gatinho"
+   "especie": "gatinho",
+   "voz": "Gemini TTS (gemini-3.8-flash-tts)"
   }
  ],
- "atualizado": "2026-12-15T12:27:53+00:00"
+ "atualizado": "2026-12-15T12:28:09+00:00"
 }
