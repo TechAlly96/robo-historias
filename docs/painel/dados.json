@@ -2449,7 +2449,22 @@
    "video": "https://youtube.com/shorts/vnHg6yRtorM",
    "imagens": 12,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 49534899664,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-15T12:00:21+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-15T12:00:21+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-14T07:00:34+00:00"
+ "atualizado": "2026-12-15T12:00:21+00:00"
 }
