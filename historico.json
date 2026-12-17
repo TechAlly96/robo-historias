@@ -728,5 +728,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-17T00:38:37+00:00",
+    "id": "j3BVyvFsmWI",
+    "url": "https://youtube.com/shorts/j3BVyvFsmWI",
+    "titulo": "O Grande Coração de Paulinho 🐘",
+    "moral": "O verdadeiro valor está em um coração prestativo e amoroso, que honra e cuida dos mais velhos.",
+    "privacidade": "public",
+    "materia": "educação moral e cívica",
+    "topico": "ajudar e respeitar os mais velhos",
+    "valor": "respeito",
+    "especie": "elefantinho",
+    "versiculo": {
+      "ref": "1 Samuel 16:7",
+      "texto": "O homem vê o que está diante dos olhos, porém o Senhor olha para o coração."
+    },
+    "resumo": "O elefantinho Paulinho aprende com sua mãe a ter respeito e paciência com os idosos ao ajudar uma capivara velhinha.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
