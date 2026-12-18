@@ -749,5 +749,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-18T01:25:17+00:00",
+    "id": "qbUed6r9T6o",
+    "url": "https://youtube.com/shorts/qbUed6r9T6o",
+    "titulo": "O Segredo da Mata Atlântica 🌳",
+    "moral": "Perdoar os amigos de coração traz verdadeira paz e conserva a alegria em nossos relacionamentos.",
+    "privacidade": "public",
+    "materia": "geografia",
+    "topico": "a Mata Atlântica",
+    "valor": "perdão",
+    "especie": "ovelhinha",
+    "versiculo": {
+      "ref": "Efésios 4:32",
+      "texto": "Sede uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros."
+    },
+    "resumo": "Na úmida Mata Atlântica, a ovelhinha Belinha supera a frustração e perdoa o amigo Nico após ele derrubar suas folhas coletadas.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
