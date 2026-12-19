@@ -770,5 +770,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-19T01:20:45+00:00",
+    "id": "7NNnwEuAFbQ",
+    "url": "https://youtube.com/shorts/7NNnwEuAFbQ",
+    "titulo": "Guga e o Segredo da Chuva 🌧️",
+    "moral": "Falar a verdade traz paz e honra a Deus em todas as situações.",
+    "privacidade": "public",
+    "materia": "ciências",
+    "topico": "o ciclo da água e a chuva",
+    "valor": "honestidade",
+    "especie": "bezerrinho",
+    "versiculo": {
+      "ref": "Efésios 4:25",
+      "texto": "Deixai a mentira e falai a verdade cada um com o seu próximo."
+    },
+    "resumo": "Guga derrama um balde de água, pensa em mentir, mas escolhe a honestidade e aprende sobre o ciclo da chuva com sua mãe.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
