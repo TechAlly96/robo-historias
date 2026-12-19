@@ -2649,7 +2649,7 @@
    "inicio": "2026-12-19T00:39:41+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2658,10 +2658,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-19T00:39:42+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-19T00:40:25+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Lino e o Segredo da Chuva 🌧️",
+   "especie": "esquilo"
   }
  ],
- "atualizado": "2026-12-19T00:39:43+00:00"
+ "atualizado": "2026-12-19T00:40:25+00:00"
 }
