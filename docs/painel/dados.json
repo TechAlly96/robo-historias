@@ -2649,7 +2649,7 @@
    "inicio": "2026-12-19T00:39:41+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "1/5 Roteiro",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2662,6 +2662,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-19T00:40:25+00:00"
+    },
+    {
+     "nome": "1/5 Roteiro",
+     "inicio": "2026-12-19T00:55:33+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -2669,5 +2673,5 @@
    "especie": "esquilo"
   }
  ],
- "atualizado": "2026-12-19T00:40:25+00:00"
+ "atualizado": "2026-12-19T00:55:33+00:00"
 }
