@@ -2701,9 +2701,9 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2026-12-20T00:38:31+00:00",
-   "fim": null,
-   "situacao": "rodando",
-   "etapa": "5/5 Publicação",
+   "fim": "2026-12-20T01:06:58+00:00",
+   "situacao": "publicado",
+   "etapa": "Finalizado",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2728,13 +2728,20 @@
     {
      "nome": "5/5 Publicação",
      "inicio": "2026-12-20T00:59:00+00:00"
+    },
+    {
+     "nome": "Finalizado",
+     "inicio": "2026-12-20T01:06:58+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "A Corujinha Tutu Descobre o Poder das Frutas 🍎",
    "especie": "corujinha",
-   "voz": "Gemini TTS (gemini-3.8-flash-tts)"
+   "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+   "video": "https://youtube.com/shorts/8nqXjxtNayI",
+   "imagens": 8,
+   "mensagem": "Vídeo publicado no canal."
   }
  ],
- "atualizado": "2026-12-20T00:59:00+00:00"
+ "atualizado": "2026-12-20T01:06:59+00:00"
 }
