@@ -791,5 +791,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-20T01:06:58+00:00",
+    "id": "8nqXjxtNayI",
+    "url": "https://youtube.com/shorts/8nqXjxtNayI",
+    "titulo": "A Corujinha Tutu Descobre o Poder das Frutas 🍎",
+    "moral": "Ser grato a Deus por alimentos saudáveis nos ajuda a viver com alegria e saúde.",
+    "privacidade": "public",
+    "materia": "saúde e higiene",
+    "topico": "comer frutas e verduras",
+    "valor": "gratidão",
+    "especie": "corujinha",
+    "versiculo": {
+      "ref": "1 Tessalonicenses 5:18",
+      "texto": "Em tudo dai graças."
+    },
+    "resumo": "Tutu aprende a importância das frutas e verduras e promete agradecer a Deus por cada refeição saudável.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
