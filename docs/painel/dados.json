@@ -2703,7 +2703,7 @@
    "inicio": "2026-12-20T00:38:31+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2712,10 +2712,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-20T00:38:33+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-20T00:45:46+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "A Corujinha Tutu Descobre o Poder das Frutas 🍎",
+   "especie": "corujinha"
   }
  ],
- "atualizado": "2026-12-20T00:38:33+00:00"
+ "atualizado": "2026-12-20T00:45:47+00:00"
 }
