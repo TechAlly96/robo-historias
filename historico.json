@@ -812,5 +812,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-21T01:46:23+00:00",
+    "id": "1YXNyha5-hw",
+    "url": "https://youtube.com/shorts/1YXNyha5-hw",
+    "titulo": "Teo e o Desafio das Vogais 🐆",
+    "moral": "Ter coragem significa confiar em Deus e seguir em frente com determinação, mesmo quando sentimos medo.",
+    "privacidade": "public",
+    "materia": "português",
+    "topico": "as vogais A, E, I, O, U",
+    "valor": "coragem",
+    "especie": "onça-pintada",
+    "versiculo": {
+      "ref": "Josué 1:9",
+      "texto": "Esforça-te e tem bom ânimo; não temas, porque o Senhor, teu Deus, é contigo por onde quer que andares."
+    },
+    "resumo": "Ao encontrar uma trilha bloqueada por letras, a oncinha Teo escolhe ter coragem para decifrar as cinco vogais e abrir o caminho.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.7-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
