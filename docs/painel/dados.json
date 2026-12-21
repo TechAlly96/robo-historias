@@ -2747,9 +2747,9 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2026-12-21T01:29:50+00:00",
-   "fim": null,
-   "situacao": "rodando",
-   "etapa": "5/5 Publicação",
+   "fim": "2026-12-21T01:46:23+00:00",
+   "situacao": "publicado",
+   "etapa": "Finalizado",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2774,13 +2774,20 @@
     {
      "nome": "5/5 Publicação",
      "inicio": "2026-12-21T01:38:08+00:00"
+    },
+    {
+     "nome": "Finalizado",
+     "inicio": "2026-12-21T01:46:23+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "Teo e o Desafio das Vogais 🐆",
    "especie": "onça-pintada",
-   "voz": "Gemini TTS (gemini-3.8-flash-tts)"
+   "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+   "video": "https://youtube.com/shorts/1YXNyha5-hw",
+   "imagens": 12,
+   "mensagem": "Vídeo publicado no canal."
   }
  ],
- "atualizado": "2026-12-21T01:38:08+00:00"
+ "atualizado": "2026-12-21T01:46:23+00:00"
 }
