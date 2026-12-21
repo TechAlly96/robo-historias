@@ -2749,7 +2749,7 @@
    "inicio": "2026-12-21T01:29:50+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2758,10 +2758,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-21T01:29:52+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-21T01:34:14+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Teo e o Desafio das Vogais 🐆",
+   "especie": "onça-pintada"
   }
  ],
- "atualizado": "2026-12-21T01:29:52+00:00"
+ "atualizado": "2026-12-21T01:34:14+00:00"
 }
