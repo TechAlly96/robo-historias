@@ -2795,7 +2795,7 @@
    "inicio": "2026-12-22T00:42:56+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2816,6 +2816,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-22T00:55:33+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-12-22T00:59:48+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -2823,5 +2827,5 @@
    "especie": "gatinho"
   }
  ],
- "atualizado": "2026-12-22T00:55:34+00:00"
+ "atualizado": "2026-12-22T00:59:48+00:00"
 }
