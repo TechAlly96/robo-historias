@@ -833,5 +833,26 @@
     "roteirista": "gemini:gemini-3.7-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-22T01:14:02+00:00",
+    "id": "RriBt3Fq1dQ",
+    "url": "https://youtube.com/shorts/RriBt3Fq1dQ",
+    "titulo": "Dudu e a Semana da Verdadeira Amizade 📅",
+    "moral": "O verdadeiro amigo demonstra amor, fidelidade e cuidado em todos os momentos.",
+    "privacidade": "public",
+    "materia": "matemática",
+    "topico": "os dias da semana",
+    "valor": "amizade",
+    "especie": "gatinho",
+    "versiculo": {
+      "ref": "Provérbios 17:17",
+      "texto": "Em todo o tempo ama o amigo."
+    },
+    "resumo": "Dudu aprende os sete dias da semana e escolhe apoiar o amigo coelho doente em vez de brincar sozinho.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
