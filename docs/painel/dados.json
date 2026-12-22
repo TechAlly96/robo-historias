@@ -2795,7 +2795,7 @@
    "inicio": "2026-12-22T00:42:56+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2812,12 +2812,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-22T00:53:22+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-22T00:55:33+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
-   "titulo": "A Festa dos Sete Dias",
-   "especie": "pintinho"
+   "titulo": "Dudu e a Semana da Verdadeira Amizade 📅",
+   "especie": "gatinho"
   }
  ],
- "atualizado": "2026-12-22T00:53:22+00:00"
+ "atualizado": "2026-12-22T00:55:34+00:00"
 }
