@@ -854,5 +854,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-23T01:58:58+00:00",
+    "id": "Xhflqur4tLo",
+    "url": "https://youtube.com/shorts/Xhflqur4tLo",
+    "titulo": "Lupi Aprende a Atravessar a Rua com Segurança 🚦",
+    "moral": "Ouvir com atenção a orientação dos pais e adultos nos traz proteção e sabedoria para fazer escolhas seguras.",
+    "privacidade": "public",
+    "materia": "segurança",
+    "topico": "atravessar a rua de mãos dadas com um adulto",
+    "valor": "sabedoria",
+    "especie": "cachorrinho",
+    "versiculo": {
+      "ref": "Provérbios 1:5",
+      "texto": "O sábio ouvirá e crescerá em ciência."
+    },
+    "resumo": "O cachorrinho Lupi aprende com sua mãe que nunca deve correr para a rua sozinho e que atravessar de mãos dadas com um adulto garante uma brincadeira segura.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
