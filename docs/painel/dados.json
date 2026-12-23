@@ -2849,7 +2849,7 @@
    "inicio": "2026-12-23T01:28:37+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2858,10 +2858,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-23T01:28:39+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-23T01:33:29+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Lupi Aprende a Atravessar a Rua com Segurança 🚦",
+   "especie": "cachorrinho"
   }
  ],
- "atualizado": "2026-12-23T01:28:39+00:00"
+ "atualizado": "2026-12-23T01:33:30+00:00"
 }
