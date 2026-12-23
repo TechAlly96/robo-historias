@@ -2849,7 +2849,7 @@
    "inicio": "2026-12-23T01:28:37+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2862,6 +2862,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-23T01:33:29+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-12-23T01:50:13+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -2869,5 +2873,5 @@
    "especie": "cachorrinho"
   }
  ],
- "atualizado": "2026-12-23T01:33:30+00:00"
+ "atualizado": "2026-12-23T01:50:13+00:00"
 }
