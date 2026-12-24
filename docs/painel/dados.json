@@ -2893,8 +2893,8 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2026-12-24T01:33:15+00:00",
-   "fim": null,
-   "situacao": "rodando",
+   "fim": "2026-12-24T01:52:52+00:00",
+   "situacao": "erro",
    "etapa": "2/5 Imagens",
    "etapas": [
     {
@@ -2920,8 +2920,13 @@
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "Lelê Aprende a Respeitar a Fila 🎡",
-   "especie": "ovelhinha"
+   "especie": "ovelhinha",
+   "imagens": 25,
+   "mensagem": "Algumas cenas continuaram com erros (animal errado, membros a mais ou texto) mesmo depois das correções. Para não mostrar imagem errada às crianças, nada foi publicado. O robô tenta uma história nova no próximo horário.",
+   "recupera": true,
+   "tecnico": "RuntimeError: Imagens incompatíveis com a história mesmo após correções: {4: 'Presença de personagem extra (duas ovelhas filhotes) e corpo deformado ao fundo.', 5: 'Deformação evidente no porquinho, que aparece com duas cabeças empilhadas.', 7: 'Deformação no protagonista com elemento estranho no braço e presença de personagem híbrido (traços de porco e ovelha) ao fundo.'}. Nada será publicado.",
+   "etapa_erro": "2/5 Imagens"
   }
  ],
- "atualizado": "2026-12-24T01:45:19+00:00"
+ "atualizado": "2026-12-24T01:52:52+00:00"
 }
