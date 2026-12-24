@@ -2895,7 +2895,7 @@
    "inicio": "2026-12-24T01:33:15+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2904,10 +2904,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-24T01:33:17+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-24T01:39:24+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Bino Aprendendo a Esperar a Vez 🐘",
+   "especie": "elefantinho"
   }
  ],
- "atualizado": "2026-12-24T01:33:17+00:00"
+ "atualizado": "2026-12-24T01:39:24+00:00"
 }
