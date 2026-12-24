@@ -2926,7 +2926,22 @@
    "recupera": true,
    "tecnico": "RuntimeError: Imagens incompatíveis com a história mesmo após correções: {4: 'Presença de personagem extra (duas ovelhas filhotes) e corpo deformado ao fundo.', 5: 'Deformação evidente no porquinho, que aparece com duas cabeças empilhadas.', 7: 'Deformação no protagonista com elemento estranho no braço e presença de personagem híbrido (traços de porco e ovelha) ao fundo.'}. Nada será publicado.",
    "etapa_erro": "2/5 Imagens"
+  },
+  {
+   "id": 51490456313,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-24T02:21:01+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-24T02:21:01+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-24T01:52:52+00:00"
+ "atualizado": "2026-12-24T02:21:01+00:00"
 }
