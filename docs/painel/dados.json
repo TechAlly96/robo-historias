@@ -2980,7 +2980,7 @@
    "inicio": "2026-12-25T01:26:24+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2993,6 +2993,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-25T01:36:02+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-12-25T01:39:10+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -3000,5 +3004,5 @@
    "especie": "bezerrinho"
   }
  ],
- "atualizado": "2026-12-25T01:36:02+00:00"
+ "atualizado": "2026-12-25T01:39:10+00:00"
 }
