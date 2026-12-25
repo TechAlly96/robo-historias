@@ -896,5 +896,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-25T01:41:41+00:00",
+    "id": "TMmDezTvYZU",
+    "url": "https://youtube.com/shorts/TMmDezTvYZU",
+    "titulo": "Neco e os Pontos Cardeais 🧭",
+    "moral": "A alegria de viver cada dia com gratidão nos fortalece para superar qualquer dúvida com sabedoria.",
+    "privacidade": "public",
+    "materia": "geografia",
+    "topico": "os pontos cardeais: norte, sul, leste e oeste",
+    "valor": "alegria",
+    "especie": "bezerrinho",
+    "versiculo": {
+      "ref": "Salmos 118:24",
+      "texto": "Este é o dia que fez o Senhor; regozijemo-nos e alegremo-nos nele."
+    },
+    "resumo": "O bezerrinho Neco aprende a se orientar pelos pontos cardeais e escolhe manter a alegria ao procurar uma macieira na fazenda.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
