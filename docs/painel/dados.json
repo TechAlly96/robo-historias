@@ -2980,7 +2980,7 @@
    "inicio": "2026-12-25T01:26:24+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -2989,10 +2989,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-25T01:26:25+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-25T01:36:02+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Neco e os Pontos Cardeais 🧭",
+   "especie": "bezerrinho"
   }
  ],
- "atualizado": "2026-12-25T01:26:26+00:00"
+ "atualizado": "2026-12-25T01:36:02+00:00"
 }
