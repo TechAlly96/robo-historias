@@ -3026,7 +3026,7 @@
    "inicio": "2026-12-26T01:18:08+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "3/5 Narração",
    "etapas": [
     {
      "nome": "Preparando",
@@ -3039,6 +3039,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-26T01:22:59+00:00"
+    },
+    {
+     "nome": "3/5 Narração",
+     "inicio": "2026-12-26T01:31:10+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -3046,5 +3050,5 @@
    "especie": "corujinha"
   }
  ],
- "atualizado": "2026-12-26T01:22:59+00:00"
+ "atualizado": "2026-12-26T01:31:10+00:00"
 }
