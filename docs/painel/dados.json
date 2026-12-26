@@ -3024,9 +3024,9 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2026-12-26T01:18:08+00:00",
-   "fim": null,
-   "situacao": "rodando",
-   "etapa": "5/5 Publicação",
+   "fim": "2026-12-26T01:48:09+00:00",
+   "situacao": "publicado",
+   "etapa": "Finalizado",
    "etapas": [
     {
      "nome": "Preparando",
@@ -3051,13 +3051,20 @@
     {
      "nome": "5/5 Publicação",
      "inicio": "2026-12-26T01:32:05+00:00"
+    },
+    {
+     "nome": "Finalizado",
+     "inicio": "2026-12-26T01:48:09+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "Leco e as Quatro Estações 🍂",
    "especie": "corujinha",
-   "voz": "Gemini TTS (gemini-3.8-flash-tts)"
+   "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+   "video": "https://youtube.com/shorts/HBILZrXaM-U",
+   "imagens": 7,
+   "mensagem": "Vídeo publicado no canal."
   }
  ],
- "atualizado": "2026-12-26T01:32:05+00:00"
+ "atualizado": "2026-12-26T01:48:10+00:00"
 }
