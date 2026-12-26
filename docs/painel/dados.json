@@ -3018,7 +3018,22 @@
    "video": "https://youtube.com/shorts/TMmDezTvYZU",
    "imagens": 10,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 51876358001,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2026-12-26T01:18:08+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2026-12-26T01:18:08+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-25T01:41:42+00:00"
+ "atualizado": "2026-12-26T01:18:08+00:00"
 }
