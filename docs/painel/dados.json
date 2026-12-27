@@ -3072,14 +3072,19 @@
    "inicio": "2026-12-27T00:55:18+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "Preparando",
+   "etapa": "1/5 Roteiro",
    "etapas": [
     {
      "nome": "Preparando",
      "inicio": "2026-12-27T00:55:18+00:00"
+    },
+    {
+     "nome": "1/5 Roteiro",
+     "inicio": "2026-12-27T00:55:19+00:00"
     }
-   ]
+   ],
+   "estudio": "Estúdio FLUX"
   }
  ],
- "atualizado": "2026-12-27T00:55:18+00:00"
+ "atualizado": "2026-12-27T00:55:19+00:00"
 }
