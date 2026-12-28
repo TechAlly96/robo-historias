@@ -959,5 +959,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-28T01:46:58+00:00",
+    "id": "ui4h94uL7Fs",
+    "url": "https://youtube.com/shorts/ui4h94uL7Fs",
+    "titulo": "Mimi e a Descoberta dos Opostos 🐱",
+    "moral": "Honrar e obedecer aos pais nos protege dos perigos e nos traz segurança.",
+    "privacidade": "public",
+    "materia": "português",
+    "topico": "opostos: grande e pequeno, alto e baixo",
+    "valor": "obediência aos pais",
+    "especie": "gatinho",
+    "versiculo": {
+      "ref": "Êxodo 20:12",
+      "texto": "Honra a teu pai e a tua mãe."
+    },
+    "resumo": "O gatinho Mimi aprende sobre os opostos grande, pequeno, alto e baixo ao obedecer à sua mãe para resgatar seu brinquedo com segurança.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
