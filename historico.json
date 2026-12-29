@@ -980,5 +980,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-29T00:29:16+00:00",
+    "id": "WBWkn2sroO0",
+    "url": "https://youtube.com/shorts/WBWkn2sroO0",
+    "titulo": "O Padrão Colorido de Fred 🎨",
+    "moral": "Reconhecer que os outros têm muito a nos ensinar é um ato de humildade que traz verdadeira paz.",
+    "privacidade": "public",
+    "materia": "matemática",
+    "topico": "sequências e padrões de cores",
+    "valor": "humildade",
+    "especie": "cachorrinho",
+    "versiculo": {
+      "ref": "Filipenses 2:3",
+      "texto": "Cada um considere os outros superiores a si mesmo."
+    },
+    "resumo": "O cachorrinho Fred aprende a criar sequências de cores e descobre a humildade ao valorizar o conhecimento do seu amigo.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
