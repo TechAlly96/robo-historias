@@ -3210,7 +3210,7 @@
    "inicio": "2026-12-30T01:56:06+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "2/5 Imagens",
+   "etapa": "1/5 Roteiro",
    "etapas": [
     {
      "nome": "Preparando",
@@ -3223,6 +3223,10 @@
     {
      "nome": "2/5 Imagens",
      "inicio": "2026-12-30T01:56:40+00:00"
+    },
+    {
+     "nome": "1/5 Roteiro",
+     "inicio": "2026-12-30T01:57:45+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -3230,5 +3234,5 @@
    "especie": "ovelhinha"
   }
  ],
- "atualizado": "2026-12-30T01:56:40+00:00"
+ "atualizado": "2026-12-30T01:57:45+00:00"
 }
