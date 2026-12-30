@@ -3210,7 +3210,7 @@
    "inicio": "2026-12-30T01:56:06+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -3227,12 +3227,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-30T01:57:45+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-30T01:58:24+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
-   "titulo": "A Ovelhinha Duda e a Escolha da Paz 🕊️",
-   "especie": "ovelhinha"
+   "titulo": "Tavinho e a Sabedoria da Paz 🕊️",
+   "especie": "bezerrinho"
   }
  ],
- "atualizado": "2026-12-30T01:57:45+00:00"
+ "atualizado": "2026-12-30T01:58:24+00:00"
 }
