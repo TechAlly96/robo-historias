@@ -1001,5 +1001,26 @@
     "roteirista": "gemini:gemini-3.5-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-30T02:10:10+00:00",
+    "id": "iSHJWAVc1Y4",
+    "url": "https://youtube.com/shorts/iSHJWAVc1Y4",
+    "titulo": "Tavinho e a Sabedoria da Paz 🕊️",
+    "moral": "Quem escolhe a mansidão promove a paz e protege a vida com sabedoria.",
+    "privacidade": "public",
+    "materia": "segurança",
+    "topico": "não mexer em tomadas",
+    "valor": "paz",
+    "especie": "bezerrinho",
+    "versiculo": {
+      "ref": "Mateus 5:9",
+      "texto": "Bem-aventurados os pacificadores, porque eles serão chamados filhos de Deus."
+    },
+    "resumo": "Ao ver o amigo tentar mexer em uma tomada perigosa, o bezerrinho Tavinho age como pacificador e chama a mãe para ensinar sobre segurança.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.8-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
