@@ -1022,5 +1022,26 @@
     "roteirista": "gemini:gemini-3.8-flash",
     "voz": "Gemini TTS (gemini-3.8-flash-tts)",
     "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
+  },
+  {
+    "data": "2026-12-31T02:17:10+00:00",
+    "id": "gDQ67l_sGdY",
+    "url": "https://youtube.com/shorts/gDQ67l_sGdY",
+    "titulo": "Kiko e o Valor de Cumprir Promessas 🤝",
+    "moral": "A resposta suave e gentil acalma a irritação e fortalece as promessas de amizade.",
+    "privacidade": "public",
+    "materia": "educação moral e cívica",
+    "topico": "cumprir combinados e promessas",
+    "valor": "gentileza",
+    "especie": "corujinha",
+    "versiculo": {
+      "ref": "Provérbios 15:1",
+      "texto": "A resposta branda desvia o furor."
+    },
+    "resumo": "A corujinha Kiko cumpre sua promessa de ajudar o amigo coelho e acalma a raiva dele usando palavras gentis.",
+    "estudio": "flux",
+    "roteirista": "gemini:gemini-3.5-flash",
+    "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+    "modelo_imagem": "@cf/black-forest-labs/flux-1-schnell"
   }
 ]
