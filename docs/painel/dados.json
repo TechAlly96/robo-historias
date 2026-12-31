@@ -3264,7 +3264,7 @@
    "inicio": "2026-12-31T01:45:40+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -3273,10 +3273,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2026-12-31T01:45:42+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2026-12-31T01:48:34+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "Pipo e o Valor das Promessas 🦉",
+   "especie": "corujinha"
   }
  ],
- "atualizado": "2026-12-31T01:45:42+00:00"
+ "atualizado": "2026-12-31T01:48:34+00:00"
 }
