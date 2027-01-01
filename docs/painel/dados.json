@@ -3310,7 +3310,22 @@
    "video": "https://youtube.com/shorts/gDQ67l_sGdY",
    "imagens": 20,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 53072349883,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2027-01-01T01:56:59+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2027-01-01T01:56:59+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2026-12-31T02:17:10+00:00"
+ "atualizado": "2027-01-01T01:57:00+00:00"
 }
