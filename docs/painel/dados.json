@@ -3316,9 +3316,9 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2027-01-01T01:56:59+00:00",
-   "fim": null,
-   "situacao": "rodando",
-   "etapa": "5/5 Publicação",
+   "fim": "2027-01-01T02:23:24+00:00",
+   "situacao": "publicado",
+   "etapa": "Finalizado",
    "etapas": [
     {
      "nome": "Preparando",
@@ -3343,13 +3343,20 @@
     {
      "nome": "5/5 Publicação",
      "inicio": "2027-01-01T02:11:29+00:00"
+    },
+    {
+     "nome": "Finalizado",
+     "inicio": "2027-01-01T02:23:24+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "Beto e o Bioma dos Pampas 🌾",
    "especie": "peixe-boi",
-   "voz": "Gemini TTS (gemini-3.8-flash-tts)"
+   "voz": "Gemini TTS (gemini-3.8-flash-tts)",
+   "video": "https://youtube.com/shorts/8NxJ6ddHJ1w",
+   "imagens": 12,
+   "mensagem": "Vídeo publicado no canal."
   }
  ],
- "atualizado": "2027-01-01T02:11:29+00:00"
+ "atualizado": "2027-01-01T02:23:25+00:00"
 }
