@@ -3318,7 +3318,7 @@
    "inicio": "2027-01-01T01:56:59+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "4/5 Montagem",
+   "etapa": "5/5 Publicação",
    "etapas": [
     {
      "nome": "Preparando",
@@ -3339,6 +3339,10 @@
     {
      "nome": "4/5 Montagem",
      "inicio": "2027-01-01T02:10:51+00:00"
+    },
+    {
+     "nome": "5/5 Publicação",
+     "inicio": "2027-01-01T02:11:29+00:00"
     }
    ],
    "estudio": "Estúdio FLUX",
@@ -3347,5 +3351,5 @@
    "voz": "Gemini TTS (gemini-3.8-flash-tts)"
   }
  ],
- "atualizado": "2027-01-01T02:10:51+00:00"
+ "atualizado": "2027-01-01T02:11:29+00:00"
 }
