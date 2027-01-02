@@ -3356,7 +3356,22 @@
    "video": "https://youtube.com/shorts/8NxJ6ddHJ1w",
    "imagens": 12,
    "mensagem": "Vídeo publicado no canal."
+  },
+  {
+   "id": 53232980366,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2027-01-02T02:01:39+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2027-01-02T02:01:39+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2027-01-01T02:23:25+00:00"
+ "atualizado": "2027-01-02T02:01:40+00:00"
 }
