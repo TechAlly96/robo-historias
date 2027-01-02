@@ -3362,8 +3362,8 @@
    "tentativa": 1,
    "evento": "schedule",
    "inicio": "2027-01-02T02:01:39+00:00",
-   "fim": null,
-   "situacao": "rodando",
+   "fim": "2027-01-02T02:12:32+00:00",
+   "situacao": "erro",
    "etapa": "1/5 Roteiro",
    "etapas": [
     {
@@ -3385,8 +3385,13 @@
    ],
    "estudio": "Estúdio FLUX",
    "titulo": "O piquenique do amor ao próximo 🐢",
-   "especie": "tartaruga-marinha"
+   "especie": "tartaruga-marinha",
+   "imagens": 7,
+   "mensagem": "O revisor reprovou o roteiro nas 4 tentativas (erro de português, de conteúdo ou de coerência). O robô escreve uma história nova no próximo horário.",
+   "recupera": true,
+   "tecnico": "RuntimeError: Roteiro reprovado em todas as tentativas; nada será publicado.",
+   "etapa_erro": "1/5 Roteiro"
   }
  ],
- "atualizado": "2027-01-02T02:06:07+00:00"
+ "atualizado": "2027-01-02T02:12:32+00:00"
 }
