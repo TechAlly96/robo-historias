@@ -3438,7 +3438,7 @@
    "inicio": "2027-01-02T03:06:22+00:00",
    "fim": null,
    "situacao": "rodando",
-   "etapa": "1/5 Roteiro",
+   "etapa": "2/5 Imagens",
    "etapas": [
     {
      "nome": "Preparando",
@@ -3447,10 +3447,16 @@
     {
      "nome": "1/5 Roteiro",
      "inicio": "2027-01-02T03:06:23+00:00"
+    },
+    {
+     "nome": "2/5 Imagens",
+     "inicio": "2027-01-02T03:10:48+00:00"
     }
    ],
-   "estudio": "Estúdio FLUX"
+   "estudio": "Estúdio FLUX",
+   "titulo": "O Banquete do Bem na Floresta 🍇",
+   "especie": "tucano"
   }
  ],
- "atualizado": "2027-01-02T03:06:24+00:00"
+ "atualizado": "2027-01-02T03:10:48+00:00"
 }
