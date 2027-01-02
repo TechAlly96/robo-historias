@@ -3430,7 +3430,22 @@
    "recupera": true,
    "tecnico": "EspecieDificil: a IA de imagem não acertou a espécie 'boto-cor-de-rosa'",
    "etapa_erro": "2/5 Imagens"
+  },
+  {
+   "id": 53239733621,
+   "tentativa": 1,
+   "evento": "schedule",
+   "inicio": "2027-01-02T03:06:22+00:00",
+   "fim": null,
+   "situacao": "rodando",
+   "etapa": "Preparando",
+   "etapas": [
+    {
+     "nome": "Preparando",
+     "inicio": "2027-01-02T03:06:22+00:00"
+    }
+   ]
   }
  ],
- "atualizado": "2027-01-02T02:36:45+00:00"
+ "atualizado": "2027-01-02T03:06:22+00:00"
 }
