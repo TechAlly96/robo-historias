@@ -2,7 +2,7 @@
   "flux": {
     "mico-leão-dourado": "2026-11-12",
     "arara-azul": "2026-11-13",
-    "bicho-preguiça": "2026-11-16",
+    "bicho-preguiça": "2027-01-02",
     "capivara": "2026-11-24",
     "pinguim": "2026-11-25",
     "coelhinho": "2026-11-27",
@@ -20,7 +20,8 @@
     "elefantinho": "2026-12-24",
     "ovelhinha": "2026-12-30",
     "corujinha": "2026-12-31",
-    "tartaruga-marinha": "2027-01-02"
+    "tartaruga-marinha": "2027-01-02",
+    "boto-cor-de-rosa": "2027-01-02"
   },
   "sdxl": {
     "arara-azul": "2026-11-13"
